@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "TinyCode Editor",
+  "version": "1.0.0",
+  "description": "A lightweight code editor popup with Monaco Editor",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "TinyCode Editor"
+  },
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  }
+}
